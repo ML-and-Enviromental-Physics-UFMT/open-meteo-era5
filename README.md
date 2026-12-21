@@ -548,4 +548,4 @@ Os dados dos artigos foram conferidos no Crossref e os dos datasets nos metadado
 
 ## Licença
 
-O texto do guia está sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0). Os scripts da pasta `scripts/` e os trechos de código do guia estão sob a [licença MIT](LICENSE). As licenças não cobrem os dados baixados pelos scripts: o Open-Meteo, o ERA5, o Sentinel-2, o FIRMS e o CAMS seguem os termos de cada provedor, listados nas Fontes.
+O texto do guia está sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0). Os scripts e os trechos de código do guia estão sob a [licença MIT](LICENSE). Os scripts também estão na pasta [`scripts/`](scripts/) deste repositório. As licenças não cobrem os dados baixados pelos scripts: o Open-Meteo, o ERA5, o Sentinel-2, o FIRMS e o CAMS seguem os termos de cada provedor, listados nas Fontes.
