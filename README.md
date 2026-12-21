@@ -545,3 +545,7 @@ MUÑOZ-SABATER, J. et al. ERA5-Land: a state-of-the-art global reanalysis datase
 ZIPPENFENIG, P. **Open-Meteo.com Weather API**. Versão 1.4.0. Zenodo, 2024. DOI: [10.5281/zenodo.7970649](https://doi.org/10.5281/zenodo.7970649).
 
 Os dados dos artigos foram conferidos no Crossref e os dos datasets nos metadados DataCite de cada DOI, em 18/12/2026. A página de cada dataset no CDS traz uma citação recomendada que pode listar autores ou ano diferentes dos metadados; se a revista exigir, use a forma do CDS.
+
+## Licença
+
+O texto do guia está sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0). Os scripts da pasta `scripts/` e os trechos de código do guia estão sob a [licença MIT](LICENSE). As licenças não cobrem os dados baixados pelos scripts: o Open-Meteo, o ERA5, o Sentinel-2, o FIRMS e o CAMS seguem os termos de cada provedor, listados nas Fontes.
